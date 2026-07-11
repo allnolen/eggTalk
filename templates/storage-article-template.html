@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{文章標題}}｜蛋語食光</title>
+  <meta name="description" content="{{SEO 描述}}">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://example.com/articles/{{article-id}}.html">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body class="article-page storage-theme">
+  <a class="skip-link" href="#main">跳到主要內容</a>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="主要導覽">
+      <a class="logo" href="../index.html#top" aria-label="蛋語食光首頁">
+        <span class="logo-mark" aria-hidden="true"><span></span></span>
+        <span class="logo-text">蛋語食光</span>
+      </a>
+      <div class="nav-links">
+        <a href="../index.html#topics">雞蛋知識</a>
+        <a class="nav-active" href="../index.html#questions" aria-current="page">挑選保存</a>
+        <a href="../index.html#guides">料理靈感</a>
+        <a href="../index.html#faq">營養安全</a>
+        <a href="../index.html#topics">內容分類</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <nav class="breadcrumb" aria-label="麵包屑">
+      <a href="../index.html#top">首頁</a>
+      <span aria-hidden="true">/</span>
+      <a href="../index.html#questions">挑選保存</a>
+      <span aria-hidden="true">/</span>
+      <span>{{文章標題}}</span>
+    </nav>
+
+    <article class="article-shell">
+      <header class="article-hero">
+        <div class="article-hero-copy">
+          <p class="category-badge">挑選保存</p>
+          <h1>{{主標題，可換行}}</h1>
+          <p class="article-dek">{{一句話結論}}</p>
+          <p class="article-meta-line">更新 {{YYYY-MM-DD}} ・ 約 {{閱讀分鐘}} 分鐘閱讀</p>
+        </div>
+        <figure class="article-hero-image">
+          <img src="../assets/{{hero-image}}" alt="{{主視覺替代文字}}">
+        </figure>
+      </header>
+
+      <div class="article-layout">
+        <div class="article-main">
+          <section class="decision-panel" aria-labelledby="quick-decision">
+            <h2 id="quick-decision">30 秒快速判斷</h2>
+            <div class="decision-grid">
+              <div class="decision-card"><span class="decision-step">1</span><h3>{{判斷 1}}</h3><p>{{說明}}</p></div>
+              <div class="decision-card"><span class="decision-step">2</span><h3>{{判斷 2}}</h3><p>{{說明}}</p></div>
+              <div class="decision-card"><span class="decision-step">3</span><h3>{{判斷 3}}</h3><p>{{說明}}</p></div>
+            </div>
+          </section>
+
+          <section class="answer-card" aria-labelledby="answer-title">
+            <div class="answer-mark" aria-hidden="true">✓</div>
+            <div>
+              <h2 id="answer-title">先說結論</h2>
+              <p>{{清楚、可立即採取的結論}}</p>
+            </div>
+          </section>
+
+          <section class="article-section" aria-labelledby="reasons-title">
+            <h2 id="reasons-title">{{原因區標題}}</h2>
+            <div class="reason-grid">
+              <article><span>1</span><h3>{{原因 1}}</h3><p>{{說明}}</p></article>
+              <article><span>2</span><h3>{{原因 2}}</h3><p>{{說明}}</p></article>
+              <article><span>3</span><h3>{{原因 3}}</h3><p>{{說明}}</p></article>
+            </div>
+          </section>
+
+          <section class="article-section" aria-labelledby="do-dont-title">
+            <h2 id="do-dont-title">{{可以 / 不建議區標題}}</h2>
+            <div class="do-table" role="table" aria-label="{{表格說明}}">
+              <div class="do-head good" role="columnheader">可以</div>
+              <div class="do-head bad" role="columnheader">不建議</div>
+              <div role="cell">{{可以做 1}}</div>
+              <div role="cell">{{不建議 1}}</div>
+              <div role="cell">{{可以做 2}}</div>
+              <div role="cell">{{不建議 2}}</div>
+              <div role="cell">{{可以做 3}}</div>
+              <div role="cell">{{不建議 3}}</div>
+            </div>
+          </section>
+
+          <section class="article-section" aria-labelledby="steps-title">
+            <h2 id="steps-title">{{正確處理步驟標題}}</h2>
+            <div class="steps-grid">
+              <article><span>1</span><h3>{{步驟 1}}</h3><p>{{說明}}</p></article>
+              <article><span>2</span><h3>{{步驟 2}}</h3><p>{{說明}}</p></article>
+              <article><span>3</span><h3>{{步驟 3}}</h3><p>{{說明}}</p></article>
+              <article><span>4</span><h3>{{步驟 4}}</h3><p>{{說明}}</p></article>
+            </div>
+          </section>
+
+          <section class="article-section" aria-labelledby="mistakes-title">
+            <h2 id="mistakes-title">常見保存錯誤</h2>
+            <div class="mistake-grid">
+              <article><strong>{{錯誤 1}}</strong><p>{{說明}}</p></article>
+              <article><strong>{{錯誤 2}}</strong><p>{{說明}}</p></article>
+              <article><strong>{{錯誤 3}}</strong><p>{{說明}}</p></article>
+              <article><strong>{{錯誤 4}}</strong><p>{{說明}}</p></article>
+            </div>
+          </section>
+
+          <section class="article-section relation-section" aria-labelledby="related-title">
+            <div class="relation-heading">
+              <div>
+                <p class="section-mini-label">Related reading</p>
+                <h2 id="related-title">延伸閱讀</h2>
+              </div>
+              <a href="../index.html#guides">看全部</a>
+            </div>
+            <div class="mini-card-grid">
+              {{延伸閱讀卡片，依 website/related-reading.md 填寫}}
+            </div>
+          </section>
+
+          <section class="article-section article-faq" id="faq" aria-labelledby="article-faq-title">
+            <h2 id="article-faq-title">{{分類}}問答</h2>
+            {{FAQ details，並同步 JSON-LD}}
+          </section>
+
+          <section class="article-section sources" aria-labelledby="sources-title">
+            <h2 id="sources-title">參考資料</h2>
+            <ul>{{可靠來源列表}}</ul>
+          </section>
+        </div>
+
+        <aside class="article-aside" aria-label="文章輔助資訊">
+          <section class="aside-card checklist-card">
+            <h2>保存檢查清單</h2>
+            <label><input type="checkbox" disabled> {{檢查項目 1}}</label>
+            <label><input type="checkbox" disabled> {{檢查項目 2}}</label>
+            <label><input type="checkbox" disabled> {{檢查項目 3}}</label>
+            <label><input type="checkbox" disabled> {{檢查項目 4}}</label>
+          </section>
+
+          <section class="aside-card aside-question-card" aria-labelledby="maybe-title">
+            <h2 id="maybe-title">你可能想知道</h2>
+            <div class="aside-question-links">
+              {{依 website/question-links.md 填寫問題連結}}
+            </div>
+          </section>
+        </aside>
+      </div>
+    </article>
+  </main>
+</body>
+</html>

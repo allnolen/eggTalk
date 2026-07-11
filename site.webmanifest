@@ -1,0 +1,10 @@
+{
+  "name": "蛋語食光",
+  "short_name": "蛋語食光",
+  "description": "雞蛋挑選、保存、營養與料理的日常知識庫。",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fffaf0",
+  "theme_color": "#f6c85f",
+  "lang": "zh-Hant-TW"
+}
